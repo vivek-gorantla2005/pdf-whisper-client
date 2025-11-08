@@ -13,9 +13,9 @@ const Navbar = () => {
        />
     </div>
     <ul className='flex items-center gap-10 font-semibold '>
-      <li className='hover:text-gray-500 transition-colors cursor-pointer'>Home</li>
-      <li className='hover:text-gray-500 transition-colors cursor-pointer'>Chats</li>
-      <li className='hover:text-gray-500 transition-colors cursor-pointer'>Uploads</li>
+      <li className='hover:text-gray-500 text-[#a6301b] font-extrabold transition-colors cursor-pointer'>Home</li>
+      <li className='hover:text-gray-500 text-[#a6301b] font-extrabold transition-colors cursor-pointer'>Chats</li>
+      <li className='hover:text-gray-500 text-[#a6301b] font-extrabold transition-colors cursor-pointer'>Uploads</li>
       <li><UserButton/></li>
     </ul>
     </div>
